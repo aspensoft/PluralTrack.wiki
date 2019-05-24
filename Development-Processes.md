@@ -1,0 +1,2 @@
+# Project Board
+All new work should come from the project board. Once you have collected an item from the Planning/Research status and moved the item to In Progress, you should create an Issue for it. You will be responsible for keep track of both the project item and the issue item to show the progress of the item. 
